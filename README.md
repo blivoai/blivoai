@@ -9,6 +9,8 @@
   &nbsp;·&nbsp;
   <a href="https://support.blivoai.com"><b>Help center</b></a>
   &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/blivo_ai/"><b>Instagram</b></a>
+  &nbsp;·&nbsp;
   <a href="https://blivoai.com/ar"><b>العربية</b></a>
 </p>
 
