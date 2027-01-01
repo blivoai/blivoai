@@ -11,6 +11,8 @@
   &nbsp;·&nbsp;
   <a href="https://www.instagram.com/blivo_ai/"><b>Instagram</b></a>
   &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/company/blivoai/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
   <a href="https://blivoai.com/ar"><b>العربية</b></a>
 </p>
 
