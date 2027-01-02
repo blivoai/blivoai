@@ -64,5 +64,5 @@ Built for companies in English and Arabic, with the interface, documents and con
 
 <p align="center">
   <sub>Contact: <a href="mailto:support@blivoai.com">support@blivoai.com</a> &nbsp;·&nbsp; <a href="https://blivoai.com/en/legal/privacy">Privacy</a> &nbsp;·&nbsp; <a href="https://blivoai.com/en/legal/terms">Terms</a></sub><br>
-  <sub>© 2027 BlivoAi. All rights reserved.</sub>
+  <sub>© 2026–2027 BlivoAi. All rights reserved.</sub>
 </p>
